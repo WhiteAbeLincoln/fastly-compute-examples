@@ -1,0 +1,15 @@
+# This file describes a Fastly Compute package. To learn more visit:
+# https://www.fastly.com/documentation/reference/compute/fastly-toml
+
+authors = ["7330103+WhiteAbeLincoln@users.noreply.github.com"]
+cloned_from = "https://github.com/fastly/compute-starter-kit-rust-default"
+description = "An example of an edge-rendered web dashboard which uses data from a private Campbell Cloud api"
+language = "rust"
+manifest_version = 3
+name = "aviation-dashboard"
+service_id = ""
+
+[local_server]
+
+[scripts]
+  build = "cargo build --profile release"
